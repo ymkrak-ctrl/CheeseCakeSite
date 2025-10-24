@@ -1,0 +1,6 @@
+@CheeseCakeSite.Web_HostAddress = http://localhost:5249
+
+GET {{CheeseCakeSite.Web_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
